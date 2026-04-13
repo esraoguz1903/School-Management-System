@@ -1,0 +1,17 @@
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\bin\Debug\Bonus_Project1.exe.config
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\bin\Debug\Bonus_Project1.exe
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\bin\Debug\Bonus_Project1.pdb
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\obj\Debug\Bonus_Project1.csproj.AssemblyReference.cache
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\obj\Debug\Bonus_Project1.Properties.Resources.resources
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\obj\Debug\Bonus_Project1.csproj.GenerateResource.cache
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\obj\Debug\Bonus_Project1.csproj.CoreCompileInputs.cache
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\obj\Debug\Bonus_Project1.exe
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\obj\Debug\Bonus_Project1.pdb
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\obj\Debug\Bonus_Project1.exe.config
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\obj\Debug\Bonus_Project1.FrmLogin.resources
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\obj\Debug\Bonus_Project1.FrmStudentNotes.resources
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\obj\Debug\Bonus_Project1.FrmTeacher.resources
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\obj\Debug\Bonus_Project1.FrmClubOperaiton.resources
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\obj\Debug\Bonus_Project1.FrmLessonOperation.resources
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\obj\Debug\Bonus_Project1.FrmStudentOperation.resources
+C:\Users\Esra\Desktop\UDEMY Projeler\Related Tables\Bonus_Project1\Bonus_Project1\obj\Debug\Bonus_Project1.FrmExamNotes.resources
